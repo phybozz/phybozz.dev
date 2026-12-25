@@ -92,7 +92,7 @@ body.inverted {
 	font-size: clamp(15px, 3.75vw, 17.5px);
 }
 
-.socialbuttons {
+.communitybutton {
 	background-color: rgb(28, 28, 28);
 	color: #fff;
 	padding: calc(var(--width) * .004) calc(var(--height) * .01);
@@ -109,12 +109,11 @@ body.inverted {
 	align-items: center;
 }
 
-.socialbuttons img {
+.communitybutton img {
 	width: calc(var(--width) * .01);
 	margin-right: calc(var(--width) * .0025);
 	aspect-ratio: 1 / 1;
 	object-fit: contain;
-    flex-shrink: 0;
 }
 
 .mode-toggle {
@@ -139,7 +138,7 @@ body.inverted {
 }
 
 /* socialbuttoncontainer */
-.socialbuttonscontainer {
+.communitycontainer {
 	position: fixed;
 	bottom: 1%;
     display: flex;
@@ -151,15 +150,15 @@ body.inverted {
 	gap: clamp(8px, calc(var(--width) * .005), 24px);
 }
 
-a:hover, button:hover, .socialbuttons:hover {
+a:hover, button:hover, .communitybutton:hover {
 	outline: 4px solid rgb(218, 218, 218);
 }
 
-a:focus, button:focus, .socialbuttons:focus {
+a:focus, button:focus, .communitybutton:focus {
 	outline: 4px solid rgb(218, 218, 218);
 }
 
-.socialbuttons:active, .mode-toggle:active {
+.communitybutton:active, .mode-toggle:active {
 	scale: .95;
 }
 
@@ -298,14 +297,14 @@ a:focus, button:focus, .socialbuttons:focus {
 
 
 @media (orientation: portrait), (max-width: 1000px) {
-	.socialbuttonscontainer {
+	.communitycontainer {
 		display: flex;
 		flex-wrap: nowrap;
 		justify-content: center;
 		gap: 2.5%
 	}
 
-	.socialbuttons {
+	.communitybutton {
 		height: clamp(50px, 15vw, 100px);;
         padding: 0px;
 		aspect-ratio: 1 / 1;
@@ -314,7 +313,7 @@ a:focus, button:focus, .socialbuttons:focus {
 		align-items: center;
 	}
 
-	.socialbuttons img {
+	.communitybutton img {
 		margin: 50%;
 		width: 60%;
 		height: 60%;

@@ -6,14 +6,14 @@ document.documentElement.style.setProperty('--width', `${maxWidth}px`);
 document.documentElement.style.setProperty('--height', `${maxHeight}px`);
 
 // variables
-const sbuttons = document.querySelectorAll('.socialbuttons');
+const sbuttons = document.querySelectorAll('.communitybutton');
 const layers = document.querySelectorAll('.parallax-layer1, .parallax-layer2');
 const happy = document.getElementById('happy');
 const happywrap = document.getElementById('happywrap')
 const welcome = document.getElementById('welcome');
 const cursor = document.getElementById('cursor');
 const hoverTargets = document.querySelectorAll('a, button, .mode-toggle');
-const scontainer = document.querySelectorAll('.socialbuttonscontainer')
+const scontainer = document.querySelectorAll('.communitycontainer')
 
 //cursor (mostly vibecoded btw)
 const mouseSpeedFactor = 0.1;
